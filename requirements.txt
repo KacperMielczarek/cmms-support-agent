@@ -1,0 +1,7 @@
+anthropic>=2.21
+google-genai>=1.0
+numpy>=1.26
+pydantic>=2.7
+python-dotenv>=1.0
+streamlit>=1.40
+pytest>=8.0

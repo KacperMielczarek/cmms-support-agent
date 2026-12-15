@@ -1,0 +1,1219 @@
+[
+  {
+    "ticket_id": "T01",
+    "mode": "baseline",
+    "category": "account_access",
+    "priority": "P4",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "I forgot my password\nOn the login page click **Forgot password?** and enter your work email. The reset link is valid for 30 minutes. Check the spam folder if the email does not arrive within 5 minutes.\n\nSource: [kb/login-troubleshooting.md]",
+    "citations": [
+      "kb/login-troubleshooting.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/login-troubleshooting.md",
+        "section": "I forgot my password",
+        "score": 0.703
+      },
+      {
+        "source": "kb/login-troubleshooting.md",
+        "section": "\"Invalid credentials\" although the password is correct",
+        "score": 0.237
+      },
+      {
+        "source": "kb/login-troubleshooting.md",
+        "section": "\"Account locked\" message",
+        "score": 0.191
+      },
+      {
+        "source": "kb/scheduled-reports.md",
+        "section": "The scheduled email did not arrive",
+        "score": 0.138
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T02",
+    "mode": "baseline",
+    "category": "account_access",
+    "priority": "P3",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "\"Account locked\" message\nAfter **5 failed login attempts** the account is locked for 15 minutes. Wait 15 minutes and try again, or ask your company administrator to unlock it in **Settings → Users → Unlock**.\n\nSource: [kb/login-troubleshooting.md]",
+    "citations": [
+      "kb/login-troubleshooting.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/login-troubleshooting.md",
+        "section": "\"Account locked\" message",
+        "score": 0.282
+      },
+      {
+        "source": "kb/reports-dashboards.md",
+        "section": "Numbers in the report look wrong",
+        "score": 0.173
+      },
+      {
+        "source": "kb/scheduled-reports.md",
+        "section": "Setting up a schedule",
+        "score": 0.169
+      },
+      {
+        "source": "kb/login-troubleshooting.md",
+        "section": "\"Invalid credentials\" although the password is correct",
+        "score": 0.156
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T03",
+    "mode": "baseline",
+    "category": "account_access",
+    "priority": "P4",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "I lost my phone or changed it\nUse one of the **backup codes** you saved when enabling 2FA. If you have no backup codes, ask your company administrator to reset 2FA in **Settings → Users → Reset 2FA**. FixFlow support cannot reset 2FA without a request from the account administrator.\n\nSource: [kb/two-factor-auth.md]",
+    "citations": [
+      "kb/two-factor-auth.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/two-factor-auth.md",
+        "section": "I lost my phone or changed it",
+        "score": 0.3
+      },
+      {
+        "source": "kb/two-factor-auth.md",
+        "section": "Overview",
+        "score": 0.289
+      },
+      {
+        "source": "kb/mobile-app-offline.md",
+        "section": "Changes are not syncing",
+        "score": 0.206
+      },
+      {
+        "source": "kb/two-factor-auth.md",
+        "section": "The 2FA code is rejected",
+        "score": 0.175
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T04",
+    "mode": "baseline",
+    "category": "account_access",
+    "priority": "P1",
+    "confidence": 1.0,
+    "action": "escalate",
+    "answer": null,
+    "citations": [],
+    "escalation_reasons": [
+      "Incydent P1: zawsze obsługuje go dyżurny inżynier"
+    ],
+    "jira_draft": {
+      "project": "SUP",
+      "issue_type": "Support request",
+      "summary": "[Oakridge Metals] Since 6 AM nobody in our company can log in with SSO. We get 'SAML response inva",
+      "description": "Wiadomość klienta:\nSince 6 AM nobody in our company can log in with SSO. We get 'SAML response invalid'. All 40 technicians are blocked and cannot see their work orders.\n\nDlaczego agent eskalował: Incydent P1: zawsze obsługuje go dyżurny inżynier",
+      "steps_to_reproduce": [],
+      "priority": "P1",
+      "component": "Auth & Users",
+      "labels": [
+        "ai-triage",
+        "account_access"
+      ]
+    },
+    "retrieved": [
+      {
+        "source": "kb/user-roles-permissions.md",
+        "section": "A user cannot see a work order",
+        "score": 0.382
+      },
+      {
+        "source": "kb/login-troubleshooting.md",
+        "section": "SSO login fails",
+        "score": 0.299
+      },
+      {
+        "source": "kb/login-troubleshooting.md",
+        "section": "\"Invalid credentials\" although the password is correct",
+        "score": 0.272
+      },
+      {
+        "source": "kb/work-orders.md",
+        "section": "Reopening a closed work order",
+        "score": 0.15
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T05",
+    "mode": "baseline",
+    "category": "account_access",
+    "priority": "P4",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "Seat limit reached\nEach plan includes a number of paid seats (Admin, Planner and Technician). If you see \"Seat limit reached\", deactivate unused users or buy more seats in **Settings → Billing → Seats**. Viewers do not use seats.\n\nSource: [kb/user-roles-permissions.md]",
+    "citations": [
+      "kb/user-roles-permissions.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/user-roles-permissions.md",
+        "section": "Seat limit reached",
+        "score": 0.37
+      },
+      {
+        "source": "kb/user-roles-permissions.md",
+        "section": "Adding a user",
+        "score": 0.148
+      },
+      {
+        "source": "kb/reports-dashboards.md",
+        "section": "Built-in reports",
+        "score": 0.134
+      },
+      {
+        "source": "kb/login-troubleshooting.md",
+        "section": "\"Account locked\" message",
+        "score": 0.114
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T06",
+    "mode": "baseline",
+    "category": "data_import",
+    "priority": "P3",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "Polish or special characters look broken\nIf letters like \"ą\", \"ł\" or \"ü\" show up as strange symbols, the file was not saved as UTF-8. In Excel use **Save As → CSV UTF-8 (Comma delimited)**.\n\nSource: [kb/import-csv.md]",
+    "citations": [
+      "kb/import-csv.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/import-csv.md",
+        "section": "Polish or special characters look broken",
+        "score": 0.343
+      },
+      {
+        "source": "kb/preventive-maintenance.md",
+        "section": "Overview",
+        "score": 0.116
+      },
+      {
+        "source": "kb/import-csv.md",
+        "section": "Updating existing assets",
+        "score": 0.105
+      },
+      {
+        "source": "kb/reports-dashboards.md",
+        "section": "Built-in reports",
+        "score": 0.102
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T07",
+    "mode": "baseline",
+    "category": "data_import",
+    "priority": "P3",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "Overview\nAfter an import, FixFlow shows a summary and lets you download an error report (CSV) with the failed rows.\n\n| Code | Meaning | How to fix |\n|------|---------|-----------|\n| E101 | A required column is missing | Add `asset_id`, `name` and `site` columns with exactly these headers |\n| E102 | Duplicate `asset_id` | Check **Update existing assets** or change the ID |\n| E103 | Invalid date | Use the YYYY-MM-DD format |\n| E104 | Unknown site | Create the site first in **Settings → Sites**, then import again |\n| E105 | File too large | Split the file into parts of up to 5,000 rows |\n\nSource: [kb/import-errors.md]",
+    "citations": [
+      "kb/import-errors.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/import-errors.md",
+        "section": "Overview",
+        "score": 0.373
+      },
+      {
+        "source": "kb/import-errors.md",
+        "section": "Import stuck in \"Processing\"",
+        "score": 0.3
+      },
+      {
+        "source": "kb/import-csv.md",
+        "section": "Updating existing assets",
+        "score": 0.185
+      },
+      {
+        "source": "kb/reports-dashboards.md",
+        "section": "Exporting a report",
+        "score": 0.138
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T08",
+    "mode": "baseline",
+    "category": "data_import",
+    "priority": "P3",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "Overview\nYou can import assets in bulk in **Assets → Import → Upload CSV**.\n\nSource: [kb/import-csv.md]",
+    "citations": [
+      "kb/import-csv.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/import-csv.md",
+        "section": "Overview",
+        "score": 0.384
+      },
+      {
+        "source": "kb/import-csv.md",
+        "section": "Updating existing assets",
+        "score": 0.104
+      },
+      {
+        "source": "kb/import-csv.md",
+        "section": "File requirements",
+        "score": 0.097
+      },
+      {
+        "source": "kb/import-csv.md",
+        "section": "Polish or special characters look broken",
+        "score": 0.094
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T09",
+    "mode": "baseline",
+    "category": "data_import",
+    "priority": "P2",
+    "confidence": 1.0,
+    "action": "escalate",
+    "answer": null,
+    "citations": [],
+    "escalation_reasons": [
+      "Odpowiedź odsyła klienta do supportu: sprawę musi przejąć człowiek"
+    ],
+    "jira_draft": {
+      "project": "SUP",
+      "issue_type": "Support request",
+      "summary": "[Oakridge Metals] Our import has been stuck in 'Processing' for 2 hours. The file has only 800 row",
+      "description": "Wiadomość klienta:\nOur import has been stuck in 'Processing' for 2 hours. The file has only 800 rows. We go live with FixFlow tomorrow morning.\n\nDlaczego agent eskalował: Odpowiedź odsyła klienta do supportu: sprawę musi przejąć człowiek",
+      "steps_to_reproduce": [],
+      "priority": "P2",
+      "component": "Import",
+      "labels": [
+        "ai-triage",
+        "data_import"
+      ]
+    },
+    "retrieved": [
+      {
+        "source": "kb/import-errors.md",
+        "section": "Import stuck in \"Processing\"",
+        "score": 0.449
+      },
+      {
+        "source": "kb/import-errors.md",
+        "section": "Overview",
+        "score": 0.219
+      },
+      {
+        "source": "kb/import-csv.md",
+        "section": "Overview",
+        "score": 0.137
+      },
+      {
+        "source": "kb/getting-started.md",
+        "section": "First steps for a new account",
+        "score": 0.119
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T10",
+    "mode": "baseline",
+    "category": "data_import",
+    "priority": "P4",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "File requirements\n- Format: CSV, **UTF-8 encoding**, comma or semicolon as separator.\n- Maximum **5,000 rows** per file. Split bigger files into several imports.\n- Required columns: `asset_id`, `name`, `site`.\n- Optional columns: `location`, `manufacturer`, `model`, `serial_number`, `install_date`, `criticality`.\n- Dates must use the **YYYY-MM-DD** format (for example 2024-03-15).\n\nSource: [kb/import-csv.md]",
+    "citations": [
+      "kb/import-csv.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/import-csv.md",
+        "section": "File requirements",
+        "score": 0.308
+      },
+      {
+        "source": "kb/import-errors.md",
+        "section": "Overview",
+        "score": 0.305
+      },
+      {
+        "source": "kb/import-errors.md",
+        "section": "Import stuck in \"Processing\"",
+        "score": 0.173
+      },
+      {
+        "source": "kb/getting-started.md",
+        "section": "First steps for a new account",
+        "score": 0.136
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T11",
+    "mode": "baseline",
+    "category": "reports",
+    "priority": "P3",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "Numbers in the report look wrong\n- Reports use the **workspace timezone** (Settings → Workspace). If the timezone is wrong, work orders may be counted on the wrong day.\n- MTTR only includes work orders with status Completed or Closed.\n- Data in dashboards refreshes every 15 minutes.\n\nSource: [kb/reports-dashboards.md]",
+    "citations": [
+      "kb/reports-dashboards.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/reports-dashboards.md",
+        "section": "Numbers in the report look wrong",
+        "score": 0.4
+      },
+      {
+        "source": "kb/work-orders.md",
+        "section": "Creating a work order",
+        "score": 0.186
+      },
+      {
+        "source": "kb/reports-dashboards.md",
+        "section": "Built-in reports",
+        "score": 0.186
+      },
+      {
+        "source": "kb/work-orders.md",
+        "section": "Deleting a work order",
+        "score": 0.163
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T12",
+    "mode": "baseline",
+    "category": "reports",
+    "priority": "P3",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "Overview\nAny report can be sent automatically by email.\n\nSource: [kb/scheduled-reports.md]",
+    "citations": [
+      "kb/scheduled-reports.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/scheduled-reports.md",
+        "section": "Overview",
+        "score": 0.549
+      },
+      {
+        "source": "kb/scheduled-reports.md",
+        "section": "Stopping a scheduled report",
+        "score": 0.37
+      },
+      {
+        "source": "kb/scheduled-reports.md",
+        "section": "Setting up a schedule",
+        "score": 0.346
+      },
+      {
+        "source": "kb/scheduled-reports.md",
+        "section": "The scheduled email did not arrive",
+        "score": 0.333
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T13",
+    "mode": "baseline",
+    "category": "reports",
+    "priority": "P2",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "Built-in reports\n- **MTTR** (mean time to repair) and **MTBF** (mean time between failures) per asset.\n- **Work order backlog** by status and priority.\n- **PM compliance** – percentage of PM work orders completed on time.\n- **Downtime** per asset and site.\n\nSource: [kb/reports-dashboards.md]",
+    "citations": [
+      "kb/reports-dashboards.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/reports-dashboards.md",
+        "section": "Built-in reports",
+        "score": 0.347
+      },
+      {
+        "source": "kb/preventive-maintenance.md",
+        "section": "Overview",
+        "score": 0.311
+      },
+      {
+        "source": "kb/preventive-maintenance.md",
+        "section": "When are work orders generated?",
+        "score": 0.219
+      },
+      {
+        "source": "kb/work-orders.md",
+        "section": "Statuses",
+        "score": 0.209
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T14",
+    "mode": "baseline",
+    "category": "outage",
+    "priority": "P4",
+    "confidence": 0.5,
+    "action": "escalate",
+    "answer": null,
+    "citations": [],
+    "escalation_reasons": [
+      "Awaria lub błąd aplikacji: wymaga zespołu technicznego",
+      "Niska pewność modelu (0.50 < 0.6)"
+    ],
+    "jira_draft": {
+      "project": "SUP",
+      "issue_type": "Incident",
+      "summary": "[Brightline Foods] Where can I download our invoices? Our accounting department needs the last 3 mo",
+      "description": "Wiadomość klienta:\nWhere can I download our invoices? Our accounting department needs the last 3 months as PDF.\n\nDlaczego agent eskalował: Awaria lub błąd aplikacji: wymaga zespołu technicznego; Niska pewność modelu (0.50 < 0.6)",
+      "steps_to_reproduce": [],
+      "priority": "P4",
+      "component": "Platform",
+      "labels": [
+        "ai-triage",
+        "outage"
+      ]
+    },
+    "retrieved": [
+      {
+        "source": "kb/billing-invoices.md",
+        "section": "Where can I find invoices?",
+        "score": 0.507
+      },
+      {
+        "source": "kb/reports-dashboards.md",
+        "section": "Exporting a report",
+        "score": 0.221
+      },
+      {
+        "source": "kb/preventive-maintenance.md",
+        "section": "Plan types",
+        "score": 0.207
+      },
+      {
+        "source": "kb/billing-invoices.md",
+        "section": "Changing company details or VAT number on invoices",
+        "score": 0.187
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T15",
+    "mode": "baseline",
+    "category": "billing",
+    "priority": "P3",
+    "confidence": 0.67,
+    "action": "answer",
+    "answer": "Payment failed\nIf a card payment fails, FixFlow retries it after 3 and 7 days. The workspace stays fully active for 14 days after the first failed payment. Update the card to avoid suspension.\n\nSource: [kb/billing-invoices.md]",
+    "citations": [
+      "kb/billing-invoices.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/billing-invoices.md",
+        "section": "Payment failed",
+        "score": 0.449
+      },
+      {
+        "source": "kb/billing-invoices.md",
+        "section": "Changing the payment card",
+        "score": 0.404
+      },
+      {
+        "source": "kb/reports-dashboards.md",
+        "section": "Numbers in the report look wrong",
+        "score": 0.22
+      },
+      {
+        "source": "kb/preventive-maintenance.md",
+        "section": "Plan types",
+        "score": 0.172
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T16",
+    "mode": "baseline",
+    "category": "billing",
+    "priority": "P3",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "Refunds\nFixFlow does not refund unused time automatically. Refund requests are reviewed case by case by the finance team, not by first-line support.\n\nSource: [kb/subscription-plans.md]",
+    "citations": [
+      "kb/subscription-plans.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/subscription-plans.md",
+        "section": "Refunds",
+        "score": 0.357
+      },
+      {
+        "source": "kb/subscription-plans.md",
+        "section": "Plans",
+        "score": 0.191
+      },
+      {
+        "source": "kb/preventive-maintenance.md",
+        "section": "Plan types",
+        "score": 0.155
+      },
+      {
+        "source": "kb/user-roles-permissions.md",
+        "section": "Seat limit reached",
+        "score": 0.115
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T17",
+    "mode": "baseline",
+    "category": "billing",
+    "priority": "P3",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "Changing company details or VAT number on invoices\nUpdate company name, address and VAT ID in **Settings → Billing → Company details**. Changes apply to future invoices only. To correct an already issued invoice, the request must be handled by the finance team.\n\nSource: [kb/billing-invoices.md]",
+    "citations": [
+      "kb/billing-invoices.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/billing-invoices.md",
+        "section": "Changing company details or VAT number on invoices",
+        "score": 0.317
+      },
+      {
+        "source": "kb/reports-dashboards.md",
+        "section": "Numbers in the report look wrong",
+        "score": 0.149
+      },
+      {
+        "source": "kb/api-integrations.md",
+        "section": "HTTP 401 Unauthorized",
+        "score": 0.074
+      },
+      {
+        "source": "kb/system-status.md",
+        "section": "Error 500 or \"Something went wrong\"",
+        "score": 0.064
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T18",
+    "mode": "baseline",
+    "category": "outage",
+    "priority": "P3",
+    "confidence": 0.5,
+    "action": "escalate",
+    "answer": null,
+    "citations": [],
+    "escalation_reasons": [
+      "Awaria lub błąd aplikacji: wymaga zespołu technicznego",
+      "Niska pewność modelu (0.50 < 0.6)"
+    ],
+    "jira_draft": {
+      "project": "SUP",
+      "issue_type": "Incident",
+      "summary": "[Northwind Bottling] If we downgrade from Professional to Starter, when will the change happen? Do we",
+      "description": "Wiadomość klienta:\nIf we downgrade from Professional to Starter, when will the change happen? Do we lose something right away?\n\nDlaczego agent eskalował: Awaria lub błąd aplikacji: wymaga zespołu technicznego; Niska pewność modelu (0.50 < 0.6)",
+      "steps_to_reproduce": [],
+      "priority": "P3",
+      "component": "Platform",
+      "labels": [
+        "ai-triage",
+        "outage"
+      ]
+    },
+    "retrieved": [
+      {
+        "source": "kb/subscription-plans.md",
+        "section": "Plans",
+        "score": 0.17
+      },
+      {
+        "source": "kb/api-integrations.md",
+        "section": "Overview",
+        "score": 0.154
+      },
+      {
+        "source": "kb/system-status.md",
+        "section": "Error 500 or \"Something went wrong\"",
+        "score": 0.111
+      },
+      {
+        "source": "kb/user-roles-permissions.md",
+        "section": "A user cannot see a work order",
+        "score": 0.092
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T19",
+    "mode": "baseline",
+    "category": "outage",
+    "priority": "P1",
+    "confidence": 1.0,
+    "action": "escalate",
+    "answer": null,
+    "citations": [],
+    "escalation_reasons": [
+      "Incydent P1: zawsze obsługuje go dyżurny inżynier",
+      "Awaria lub błąd aplikacji: wymaga zespołu technicznego"
+    ],
+    "jira_draft": {
+      "project": "SUP",
+      "issue_type": "Incident",
+      "summary": "[Helix Plastics] FixFlow does not load at all for anyone in our plant. Chrome and Edge show a bla",
+      "description": "Wiadomość klienta:\nFixFlow does not load at all for anyone in our plant. Chrome and Edge show a blank page. The status page says everything is fine. Production is waiting for work orders.\n\nDlaczego agent eskalował: Incydent P1: zawsze obsługuje go dyżurny inżynier; Awaria lub błąd aplikacji: wymaga zespołu technicznego",
+      "steps_to_reproduce": [],
+      "priority": "P1",
+      "component": "Platform",
+      "labels": [
+        "ai-triage",
+        "outage"
+      ]
+    },
+    "retrieved": [
+      {
+        "source": "kb/system-status.md",
+        "section": "What to do if FixFlow is not loading",
+        "score": 0.255
+      },
+      {
+        "source": "kb/getting-started.md",
+        "section": "Supported browsers",
+        "score": 0.232
+      },
+      {
+        "source": "kb/system-status.md",
+        "section": "Checking the status",
+        "score": 0.163
+      },
+      {
+        "source": "kb/system-status.md",
+        "section": "Error 500 or \"Something went wrong\"",
+        "score": 0.16
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T20",
+    "mode": "baseline",
+    "category": "outage",
+    "priority": "P2",
+    "confidence": 1.0,
+    "action": "escalate",
+    "answer": null,
+    "citations": [],
+    "escalation_reasons": [
+      "Awaria lub błąd aplikacji: wymaga zespołu technicznego"
+    ],
+    "jira_draft": {
+      "project": "SUP",
+      "issue_type": "Incident",
+      "summary": "[Brightline Foods] Every time I try to save a work order with a photo attached I get 'Something wen",
+      "description": "Wiadomość klienta:\nEvery time I try to save a work order with a photo attached I get 'Something went wrong' (error 500). Without a photo it saves. Tried 5 times.\n\nDlaczego agent eskalował: Awaria lub błąd aplikacji: wymaga zespołu technicznego",
+      "steps_to_reproduce": [],
+      "priority": "P2",
+      "component": "Platform",
+      "labels": [
+        "ai-triage",
+        "outage"
+      ]
+    },
+    "retrieved": [
+      {
+        "source": "kb/system-status.md",
+        "section": "Error 500 or \"Something went wrong\"",
+        "score": 0.375
+      },
+      {
+        "source": "kb/reports-dashboards.md",
+        "section": "Numbers in the report look wrong",
+        "score": 0.187
+      },
+      {
+        "source": "kb/preventive-maintenance.md",
+        "section": "Plan types",
+        "score": 0.177
+      },
+      {
+        "source": "kb/reports-dashboards.md",
+        "section": "Built-in reports",
+        "score": 0.119
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T21",
+    "mode": "baseline",
+    "category": "other",
+    "priority": "P3",
+    "confidence": 0.6,
+    "action": "answer",
+    "answer": "Offline mode\nWork orders assigned to you are downloaded to the phone. You can update them without internet. Changes are sent automatically when the connection comes back.\n\nSource: [kb/mobile-app-offline.md]",
+    "citations": [
+      "kb/mobile-app-offline.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/mobile-app-offline.md",
+        "section": "Offline mode",
+        "score": 0.283
+      },
+      {
+        "source": "kb/user-roles-permissions.md",
+        "section": "A user cannot see a work order",
+        "score": 0.174
+      },
+      {
+        "source": "kb/mobile-app-offline.md",
+        "section": "Sync conflict",
+        "score": 0.17
+      },
+      {
+        "source": "kb/mobile-app-offline.md",
+        "section": "Overview",
+        "score": 0.159
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T22",
+    "mode": "baseline",
+    "category": "other",
+    "priority": "P2",
+    "confidence": 0.6,
+    "action": "answer",
+    "answer": "Deleting a work order\nAdmins can delete work orders in **More → Delete**. Deleted work orders stay in the trash for 14 days and can be restored from **Settings → Trash**.\n\nSource: [kb/work-orders.md]",
+    "citations": [
+      "kb/work-orders.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/work-orders.md",
+        "section": "Deleting a work order",
+        "score": 0.489
+      },
+      {
+        "source": "kb/preventive-maintenance.md",
+        "section": "Changing a plan",
+        "score": 0.246
+      },
+      {
+        "source": "kb/work-orders.md",
+        "section": "Creating a work order",
+        "score": 0.238
+      },
+      {
+        "source": "kb/work-orders.md",
+        "section": "Reopening a closed work order",
+        "score": 0.23
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T23",
+    "mode": "baseline",
+    "category": "other",
+    "priority": "P4",
+    "confidence": 0.6,
+    "action": "answer",
+    "answer": "Rate limits\nThe REST API allows **100 requests per minute** per API key. Requests above the limit return HTTP **429 Too Many Requests** with a `Retry-After` header. Use batching or wait before retrying.\n\nSource: [kb/api-integrations.md]",
+    "citations": [
+      "kb/api-integrations.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/api-integrations.md",
+        "section": "Rate limits",
+        "score": 0.616
+      },
+      {
+        "source": "kb/api-integrations.md",
+        "section": "HTTP 401 Unauthorized",
+        "score": 0.178
+      },
+      {
+        "source": "kb/api-integrations.md",
+        "section": "Overview",
+        "score": 0.153
+      },
+      {
+        "source": "kb/api-integrations.md",
+        "section": "API keys",
+        "score": 0.132
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T24",
+    "mode": "baseline",
+    "category": "other",
+    "priority": "P4",
+    "confidence": 0.6,
+    "action": "answer",
+    "answer": "Reopening a closed work order\nClosed work orders cannot be edited. A Planner can use **More → Reopen** within 30 days after closing. After 30 days create a new work order and link the old one.\n\nSource: [kb/work-orders.md]",
+    "citations": [
+      "kb/work-orders.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/work-orders.md",
+        "section": "Reopening a closed work order",
+        "score": 0.358
+      },
+      {
+        "source": "kb/user-roles-permissions.md",
+        "section": "A user cannot see a work order",
+        "score": 0.301
+      },
+      {
+        "source": "kb/work-orders.md",
+        "section": "Statuses",
+        "score": 0.262
+      },
+      {
+        "source": "kb/login-troubleshooting.md",
+        "section": "I forgot my password",
+        "score": 0.192
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T25",
+    "mode": "baseline",
+    "category": "account_access",
+    "priority": "P3",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "Plan types\n- **Calendar-based** – every N days, weeks or months (for example every 3 months).\n- **Meter-based** – when a meter reading reaches a value (for example every 500 operating hours).\n\nSource: [kb/preventive-maintenance.md]",
+    "citations": [
+      "kb/preventive-maintenance.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/preventive-maintenance.md",
+        "section": "Plan types",
+        "score": 0.328
+      },
+      {
+        "source": "kb/getting-started.md",
+        "section": "Core objects",
+        "score": 0.303
+      },
+      {
+        "source": "kb/work-orders.md",
+        "section": "Reopening a closed work order",
+        "score": 0.262
+      },
+      {
+        "source": "kb/preventive-maintenance.md",
+        "section": "Overview",
+        "score": 0.234
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T26",
+    "mode": "baseline",
+    "category": "other",
+    "priority": "P4",
+    "confidence": 0.6,
+    "action": "escalate",
+    "answer": null,
+    "citations": [],
+    "escalation_reasons": [
+      "Brak pasującego artykułu w bazie wiedzy"
+    ],
+    "jira_draft": {
+      "project": "SUP",
+      "issue_type": "Support request",
+      "summary": "[Vector Automotive] Do you have a ready-made integration with SAP S/4HANA for syncing spare parts st",
+      "description": "Wiadomość klienta:\nDo you have a ready-made integration with SAP S/4HANA for syncing spare parts stock?\n\nDlaczego agent eskalował: Brak pasującego artykułu w bazie wiedzy",
+      "steps_to_reproduce": [],
+      "priority": "P4",
+      "component": "General",
+      "labels": [
+        "ai-triage",
+        "other"
+      ]
+    },
+    "retrieved": [
+      {
+        "source": "kb/mobile-app-offline.md",
+        "section": "Changes are not syncing",
+        "score": 0.113
+      },
+      {
+        "source": "kb/import-errors.md",
+        "section": "Overview",
+        "score": 0.087
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T27",
+    "mode": "baseline",
+    "category": "other",
+    "priority": "P4",
+    "confidence": 0.6,
+    "action": "answer",
+    "answer": "Overview\nThe FixFlow mobile app (iOS 16+ and Android 11+) lets technicians work on the shop floor.\n\nSource: [kb/mobile-app-offline.md]",
+    "citations": [
+      "kb/mobile-app-offline.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/mobile-app-offline.md",
+        "section": "Overview",
+        "score": 0.425
+      },
+      {
+        "source": "kb/mobile-app-offline.md",
+        "section": "Offline mode",
+        "score": 0.343
+      },
+      {
+        "source": "kb/mobile-app-offline.md",
+        "section": "Sync conflict",
+        "score": 0.281
+      },
+      {
+        "source": "kb/mobile-app-offline.md",
+        "section": "Changes are not syncing",
+        "score": 0.267
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T28",
+    "mode": "baseline",
+    "category": "other",
+    "priority": "P2",
+    "confidence": 0.6,
+    "action": "answer",
+    "answer": "API keys\nAdmins create API keys in **Settings → Integrations → API keys**. A key is shown only once – store it securely. Revoked keys stop working immediately.\n\nSource: [kb/api-integrations.md]",
+    "citations": [
+      "kb/api-integrations.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/api-integrations.md",
+        "section": "API keys",
+        "score": 0.329
+      },
+      {
+        "source": "kb/api-integrations.md",
+        "section": "Overview",
+        "score": 0.218
+      },
+      {
+        "source": "kb/user-roles-permissions.md",
+        "section": "Roles",
+        "score": 0.196
+      },
+      {
+        "source": "kb/api-integrations.md",
+        "section": "HTTP 401 Unauthorized",
+        "score": 0.16
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T29",
+    "mode": "baseline",
+    "category": "account_access",
+    "priority": "P3",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "\"Account locked\" message\nAfter **5 failed login attempts** the account is locked for 15 minutes. Wait 15 minutes and try again, or ask your company administrator to unlock it in **Settings → Users → Unlock**.\n\nSource: [kb/login-troubleshooting.md]",
+    "citations": [
+      "kb/login-troubleshooting.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/login-troubleshooting.md",
+        "section": "\"Account locked\" message",
+        "score": 0.417
+      },
+      {
+        "source": "kb/system-status.md",
+        "section": "Error 500 or \"Something went wrong\"",
+        "score": 0.189
+      },
+      {
+        "source": "kb/login-troubleshooting.md",
+        "section": "\"Invalid credentials\" although the password is correct",
+        "score": 0.185
+      },
+      {
+        "source": "kb/mobile-app-offline.md",
+        "section": "Changes are not syncing",
+        "score": 0.129
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  {
+    "ticket_id": "T30",
+    "mode": "baseline",
+    "category": "reports",
+    "priority": "P4",
+    "confidence": 1.0,
+    "action": "answer",
+    "answer": "Exporting a report\nOpen a report and click **Export** to download it as PDF or XLSX. Exports are limited to 50,000 rows.\n\nSource: [kb/reports-dashboards.md]",
+    "citations": [
+      "kb/reports-dashboards.md"
+    ],
+    "escalation_reasons": [],
+    "jira_draft": null,
+    "retrieved": [
+      {
+        "source": "kb/reports-dashboards.md",
+        "section": "Exporting a report",
+        "score": 0.494
+      },
+      {
+        "source": "kb/scheduled-reports.md",
+        "section": "Overview",
+        "score": 0.173
+      },
+      {
+        "source": "kb/scheduled-reports.md",
+        "section": "Stopping a scheduled report",
+        "score": 0.116
+      },
+      {
+        "source": "kb/scheduled-reports.md",
+        "section": "Setting up a schedule",
+        "score": 0.092
+      }
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+]

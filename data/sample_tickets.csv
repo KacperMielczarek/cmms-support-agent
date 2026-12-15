@@ -1,0 +1,5 @@
+id,customer,text
+S01,Demo Plant,"I can't log in, it says my account is locked after a few wrong passwords."
+S02,Demo Plant,"The asset import says E101 for every row. What is missing?"
+S03,Demo Plant,"FixFlow is down for our whole plant and the status page shows nothing. Production is waiting."
+S04,Demo Plant,"Can we get a discount if we pay for 3 years upfront?"
